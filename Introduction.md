@@ -1,6 +1,8 @@
 # Engineering exploration
 ## Course project data 
-### Student information
-1. * Studens roll no.
-1. * Usn
-1. * Date of birth
+### marbel run machine
+1. Team number:-05
+2. Total team members:-04
+3. Branch of team members:- computer science
+|SL No.|student name|roll No.|
+|------|------------|--------|
